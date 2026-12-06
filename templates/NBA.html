@@ -1,0 +1,380 @@
+{% extends "base.html" %}
+<title>NBA YoungBoy</title>
+{% block content %}
+
+<br><br>
+<u><h1 style="font-size:50px;padding: 12px;color:blue">NBA YoungBoy</h1></u>
+
+<image src="{{ url_for('static',filename='images/Nba.jpeg')}}" style="box-shadow: 0 0 25px rgba(0, 0, 500, 0.4);height:640px;width:800px;margin:90px">
+<br>
+<h1>NBA YoungBoy, whose real name is Kentrell DeSean Gaulden, is an American rapper, singer, and songwriter born on October 20, 1999, in Baton Rouge. He rose to fame through a series of successful mixtapes and emotional street anthems that tell stories about pain, violence, loyalty, family, relationships, and life struggles.  </h1><br><br><br><br><br><br><br><br>
+
+
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-dark rounded-1 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+<br><br><h1 style="color:white;padding:0px 380px">SONGS</h1>
+<br>
+</ul>
+<br>
+
+<!-- STYLE 1 -->
+
+<!-- Kacey Talk -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Kacey talk">
+        <img src="{{ url_for('static',filename='images/Kacey talk.jpeg')}}"
+             style="box-shadow:0 0 15px rgba(490,0,0,0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Youngboy<br>
+        (Kacey talk)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Kacey talk.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- Wagwan -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Nba wagwan">
+        <img src="{{ url_for('static',filename='images/Wagwan.jpeg')}}"
+             style="box-shadow:0 0 15px rgba(490,0,0,0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        YoungBoy<br>
+        (Wagwan)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Wagwan.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- Genie -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Genie">
+        <img src="{{ url_for('static',filename='images/Genie.jpg')}}"
+             style="box-shadow:0 0 15px rgba(490,0,0,0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Youngboy<br>
+        (Genie)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Genie.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- Outside Today -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Outside today">
+        <img src="{{ url_for('static',filename='images/Outside.png')}}"
+             style="box-shadow:0 0 15px rgba(490,0,0,0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Youngboy<br>
+        (Outside today)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Outside today.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- Heart And Soul -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Heart and soul">
+        <img src="{{ url_for('static',filename='images/Heart & soul.jpeg')}}"
+             style="box-shadow:0 0 15px rgba(490,0,0,0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Youngboy<br>
+        (Heart & soul)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Heart & soul.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- Nevada -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Nevada">
+        <img src="{{ url_for('static',filename='images/Nevada.jpeg')}}"
+             style="box-shadow:0 0 15px rgba(490,0,0,0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Youngboy<br>
+        (Nevada)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Nevada.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<b>
+<br>
+<br>
+<br>
+<br>
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-dark rounded-1 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+<br><br>
+</ul>
+
+<!-- Horizontal Scrollable Image Gallery with Text -->
+<div style="
+    display: flex;
+    overflow-x: auto;
+    gap: 30px;
+    padding: 10px;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background:skyblue;
+    height:350px;
+    width:973px;
+">
+
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Lonely child"><img src="static/images/Lonely child.jpeg" alt="Image 1" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 23px;
+            font-weight: bold;
+            color: #333;
+        ">Lonely child</p>
+    </div>
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Valueble pain"><img src="static/images/Valueble pain.jpg" alt="Image 2" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 23px;
+            font-weight: bold;
+            color: #333;
+        ">Valueble pain</p>
+    </div>
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Home ain't home"><img src="static/images/Wagwan.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a> 
+        <p style="
+            margin-top: 6px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #333;
+        ">Home ain't home</p>
+    </div>
+    
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Lil top"><img src="static/images/Lil top.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">Lil top</p>
+    </div>
+        
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Finest"><img src="static/images/Finest.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">Finest</p>
+    </div>
+
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Slime cry"><img src="static/images/Slime cry.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">Slime cry</p>
+    </div>
+    
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="No love"><img src="static/images/No love.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">No love</p>
+    </div>
+</div>
+
+
+
+<!-- FOOTER -->
+<style>
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 20px 25px;
+    margin-top: 0px;
+    height : 500px
+}
+
+.footer h1 {
+    color: orange;
+    font-size: 50px;
+    margin-bottom: 100px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: gray;
+    text-decoration: none;
+    font-size: 35px;
+    margin: 0 33px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.social-icons {
+    margin: 40px 0;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 35px;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: orange;
+    transform: scale(1.2);
+}
+
+.footer p {
+    color: gray;
+    font-size: 25px;
+    margin-top: 70px;
+}
+</style>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<footer class="footer">
+
+    <h1>Hotmusic.com</h1>
+
+    <div class="footer-links">
+        <a href="Feedback">Feedback</a>
+        <a href="#">Contact Us</a>
+        <a href="#">@Instagram</a>
+    </div>
+
+    <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <p>&copy; 2026 Hotmusic || All rights reserved.</p>
+
+</footer>
+
+
+
+{%endblock%}

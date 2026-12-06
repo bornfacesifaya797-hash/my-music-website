@@ -1,0 +1,314 @@
+{% extends "base.html" %}
+<title>God featuring woman</title>
+{% block content %}
+
+<br><br>
+<u><h1 style="font-size:50px;padding: 12px;color:blue">God fearing woman</h1></u>
+
+<image src="{{ url_for('static',filename='images/God featuring woman.jpg')}}" style="box-shadow: 0 0 25px rgba(600, 0, 0, 0.4);height:640px;width:800px;margin:90px">
+<br>
+<h1>Dizo West’s “God Fearing Woman” featuring Vinchenzo M’bale is a song that celebrates the value of a woman who respects God, has good character, and carries herself with dignity. The song focuses on appreciating a woman whose beauty is matched by her faith, loyalty, humility, and the way she treats people, suggesting that a strong relationship is built on genuine values rather than appearance or material things. </h1><br>
+<br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+<!--5 STAR RATING -->
+<style>
+body{
+
+}
+
+.rating{
+    font-size:66px;
+    position:absolute;
+    bottom:-595px;
+    left:330px;
+}
+
+.star{
+    color:gray;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.star.active{
+    color:gold;
+}
+
+/* Celebration */
+.celebrate{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.confetti{
+    position:absolute;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    animation:fall 2s linear forwards;
+}
+
+@keyframes fall{
+    0%{
+        transform:translateY(-20px) rotate(0deg);
+        opacity:100;
+    }
+    100%{
+        transform:translateY(100vh) rotate(720deg);
+        opacity:100;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="rating">
+    <span class="star">&#9733;</span>
+    <span class="star">&#9733;</span>
+    <span class="star">&#9733;</span>
+    <span class="star">&#9733;</span>
+    <span class="star">&#9733;</span>
+</div>
+
+<script>
+const stars = document.querySelectorAll(".star");
+
+stars.forEach((star,index)=>{
+    star.addEventListener("click",()=>{
+        stars.forEach((s,i)=>{
+            s.classList.toggle("active", i<=index);
+        });
+
+        // Celebrate only for 5 stars
+        if(index===4){
+            celebrate();
+        }
+    });
+});
+
+function celebrate(){
+    const container=document.createElement("div");
+    container.className="celebrate";
+    document.body.appendChild(container);
+
+    const colors=["#ff0000","#00ff00","#0000ff","#ffff00","#ff00ff","#00ffff"];
+
+    for(let i=0;i<120;i++){
+        const c=document.createElement("div");
+        c.className="confetti";
+        c.style.left=Math.random()*100+"vw";
+        c.style.background=colors[Math.floor(Math.random()*colors.length)];
+        c.style.animationDelay=Math.random()*0.5+"s";
+        c.style.animationDuration=(1.5+Math.random())+"s";
+        container.appendChild(c);
+    }
+
+    setTimeout(()=>container.remove(),2500);
+}
+</script>
+
+<!-- END OF 5 STAR RATING -->
+
+
+
+
+<audio controlsList="nodownload" controls controls style="width:480px;position: absolute;bottom:-740px;left: 270px;"><source src="static/audio/God fearing woman.mp3" type="audio/mpeg"></audio>
+
+ <a href="{{ url_for('static', filename='audio/God featuring woman.mp3') }}" download="God featuring woman.mp3"><button style="border-radius:20px;position: absolute;bottom:-830px;left: 400px;font-size:30px" class="btn btn-primary" type="submit">Download mp3</button></a>
+
+
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-dark rounded-1 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+<br><br><h1 style="color:white;padding:0px 330px">OTHER SONGS</h1>
+<br>
+</ul>
+
+<!-- STYLE 1 -->
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Peace muchipalakasa">
+        <image src="{{ url_for('static',filename='images/Peace muchipalakasa.jpeg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);height:310px;width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Dizo west<br>
+        (Peace muchipalakasa)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Peace muchipalakasa.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+<!------------------------->
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Twalimenda">
+        <image src="{{ url_for('static',filename='images/Twalimenda.png')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);height:310px;width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Dizo west<br>
+        (Twalimenda)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Twalimenda.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+<!------------------------->
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Question mark">
+        <image src="{{ url_for('static',filename='images/Question mark.jpg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);height:310px;width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Dizo west<br>
+        (Question mark)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Question mark.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+<!------------------------->
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Unruly freestyle">
+        <image src="{{ url_for('static',filename='images/Unruly freestyle.webp')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);height:310px;width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Dizo west<br>
+        (unruly freestyle)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Unruly freestyle.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+<!------------------------->
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Unique">
+        <image src="{{ url_for('static',filename='images/Unique.jpeg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);height:310px;width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Dizo west<br>
+        (Unique)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Unique.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+<!------------------------->
+
+
+
+<!-- FOOTER -->
+<style>
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 20px 25px;
+    margin-top: 80px;
+    height : 500px
+}
+
+.footer h1 {
+    color: orange;
+    font-size: 50px;
+    margin-bottom: 100px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: gray;
+    text-decoration: none;
+    font-size: 35px;
+    margin: 0 33px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.social-icons {
+    margin: 40px 0;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 35px;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: orange;
+    transform: scale(1.2);
+}
+
+.footer p {
+    color: gray;
+    font-size: 25px;
+    margin-top: 70px;
+}
+</style>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<footer class="footer">
+
+    <h1>Hotmusic.com</h1>
+
+    <div class="footer-links">
+        <a href="Feedback">Feedback</a>
+        <a href="#">Contact Us</a>
+        <a href="#">@Instagram</a>
+    </div>
+
+    <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <p>&copy; 2026 Hotmusic || All rights reserved.</p>
+
+</footer>
+
+{%endblock%}

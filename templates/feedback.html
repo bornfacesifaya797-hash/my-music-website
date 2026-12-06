@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #121212;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .feedback-box{
+            width: 90%;
+            max-width: 450px;
+            background: #1e1e1e;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(255,255,255,0.1);
+        }
+
+        h2{
+            text-align: center;
+            color: #00c3ff;
+        }
+
+        input, select, textarea{
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 8px;
+            background: #2d2d2d;
+            color: white;
+        }
+
+        textarea{
+            resize: none;
+            height: 120px;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #00c3ff;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="feedback-box">
+    <h2>🔥 HotMusic Feedback</h2>
+
+    <form action="/feedback" method="POST">
+
+        <input type="text" name="name" placeholder="Your Name" required>
+
+        <input type="email" name="email" placeholder="Your Email">
+
+        <select name="rating">
+            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+            <option value="4">⭐⭐⭐⭐ Good</option>
+            <option value="3">⭐⭐⭐ Average</option>
+            <option value="2">⭐⭐ Poor</option>
+            <option value="1">⭐ Very Poor</option>
+        </select>
+
+        <textarea name="message"
+                  placeholder="Tell us what you think about our website..."
+                  required></textarea>
+
+        <button type="submit">Send Feedback</button>
+
+    </form>
+</div>
+
+</body>
+</html>

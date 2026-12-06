@@ -1,0 +1,218 @@
+{% extends "base.html" %}
+<title>Dizo west</title>
+{% block content %}
+
+<br><br>
+<u><h1 style="font-size:50px;padding: 12px;color:blue">Dizo west</h1></u>
+
+<image src="{{ url_for('static',filename='images/Dizo west.jpg')}}" style="box-shadow: 0 0 25px rgba(600, 0, 0, 0.4);height:640px;width:800px;margin:90px">
+<br>
+<h1>Dizo West is a fast-rising Zambian rapper, songwriter, and performer from the Copperbelt Province known for his conscious hip-hop style, street-inspired storytelling, and powerful lyrical delivery. He began his music journey in 2007 and pursued it seriously after completing his studies, gradually building a reputation through motivational and socially aware music.  </h1><br><br><br><br>
+
+
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-dark rounded-1 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+<br><br><h1 style="color:white;padding:0px 380px">SONGS</h1>
+<br>
+</ul>
+<br>
+
+
+
+<!-- STYLE 1 -->
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="God featuring woman">
+        <image src="{{ url_for('static',filename='images/God featuring woman.jpg')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Dizo west<br>
+        (God fearing woman)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/God fearing woman.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!------------------------->
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Twalimenda">
+        <image src="{{ url_for('static',filename='images/Twalimenda.png')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Dizo west<br>
+        (Twalimenda)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Twalimenda.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!------------------------->
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Peace muchipalakasa">
+        <image src="{{ url_for('static',filename='images/Peace muchipalakasa.jpeg')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Dizo west<br>
+        (Peace muchipalakasa)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Peace muchipalakasa.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!------------------------->
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Unruly freestyle">
+        <image src="{{ url_for('static',filename='images/Unruly freestyle.webp')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Dizo west<br>
+        (Unruly freestyle)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Unruly freestyle.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!------------------------->
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Unique">
+        <image src="{{ url_for('static',filename='images/Unique.jpeg')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Dizo west<br>
+        (Unique)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Unique.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!------------------------->
+
+
+<!-- FOOTER -->
+<style>
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 20px 25px;
+    margin-top: 80px;
+    height : 500px
+}
+
+.footer h1 {
+    color: orange;
+    font-size: 50px;
+    margin-bottom: 100px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: gray;
+    text-decoration: none;
+    font-size: 35px;
+    margin: 0 33px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.social-icons {
+    margin: 40px 0;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 35px;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: orange;
+    transform: scale(1.2);
+}
+
+.footer p {
+    color: gray;
+    font-size: 25px;
+    margin-top: 70px;
+}
+</style>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<footer class="footer">
+
+    <h1>Hotmusic.com</h1>
+
+    <div class="footer-links">
+        <a href="Feedback">Feedback</a>
+        <a href="#">Contact Us</a>
+        <a href="#">@Instagram</a>
+    </div>
+
+    <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <p>&copy; 2026 Hotmusic || All rights reserved.</p>
+
+</footer>
+{%endblock%}

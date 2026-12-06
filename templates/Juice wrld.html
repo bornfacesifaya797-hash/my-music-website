@@ -1,0 +1,375 @@
+{% extends "base.html" %}
+<title>Juice wrld</title>
+{% block content %}
+
+<br><br>
+<u><h1 style="font-size:50px;padding: 12px;color:blue">Juice wrld</h1></u>
+
+<image src="{{ url_for('static',filename='images/Juice wrld.png')}}" style="box-shadow: 0 0 25px rgba(0, 0, 500, 0.4);height:640px;width:800px;margin:90px">
+<br>
+<h1>Juice WRLD (born Jarad Anthony Higgins on December 2, 1998, in Chicago) was an American rapper, singer, and songwriter who became one of the most influential artists of his generation by blending hip-hop, emo, rock, and melodic rap. He rose to worldwide fame in 2018 with his hit song Lucid Dreams, which showcased his emotional lyrics about heartbreak, mental struggles, and personal experiences. </h1><br><br><br>
+
+
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-dark rounded-1 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+<br><br><h1 style="color:white;padding:0px 380px">SONGS</h1>
+<br>
+</ul>
+<br>
+<br><br>
+
+<!-- STYLE 1 -->
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Empty out your pockets">
+        <image src="{{ url_for('static',filename='images/Party never ends.jpeg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                      height:310px;
+                      width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Juice wrld<br>
+        (Empty out your pockets)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Empty out your pockets.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Stay high">
+        <image src="{{ url_for('static',filename='images/Legends never die.png')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                      height:310px;
+                      width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Juice wrld<br>
+        (Stay high)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Stay high.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Conversations">
+        <image src="{{ url_for('static',filename='images/Conversations.jpeg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                      height:310px;
+                      width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Juice wrld<br>
+        (Conversations)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Conversations.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Cigarettes">
+        <image src="{{ url_for('static',filename='images/Cigarettes.jpeg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                      height:310px;
+                      width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Juice wrld<br>
+        (Cigarettes)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Cigarettes.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="In my head">
+        <image src="{{ url_for('static',filename='images/In my head.jpeg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                      height:310px;
+                      width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Juice wrld<br>
+        (In my head)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/In my head.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Already dead">
+        <image src="{{ url_for('static',filename='images/Already dead.jpg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                      height:310px;
+                      width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Juice wrld<br>
+        (Already dead)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Already dead.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-dark rounded-1 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+<br><br><h1 style="color:white;padding:0px 380px"></h1>
+<br>
+</ul>
+
+<!-- Horizontal Scrollable Image Gallery with Text -->
+<div style="
+    display: flex;
+    overflow-x: auto;
+    gap: 30px;
+    padding: 10px;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background:skyblue;
+    height:350px;
+    width:973px;
+">
+
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Die with you"><img src="static/images/Die with you.jpeg" alt="Image 1" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 23px;
+            font-weight: bold;
+            color: #333;
+        ">Die with you</p>
+    </div>
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Wishing well"><img src="static/images/Legends never die.png" alt="Image 2" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 23px;
+            font-weight: bold;
+            color: #333;
+        ">Wishing well</p>
+    </div>
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Rich and blind"><img src="static/images/Goodby & good riddance.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a> 
+        <p style="
+            margin-top: 6px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #333;
+        ">Rich & blind</p>
+    </div>
+    
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Extra"><img src="static/images/Extra.webp" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">Extra</p>
+    </div>
+        
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Glo limit"><img src="static/images/Glo limit.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">Glo limit</p>
+    </div>
+
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Late night thoughts"><img src="static/images/Late night thoughts.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">late night thoughts</p>
+    </div>
+    
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="We don't get along"><img src="static/images/wdga.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">We don't get along</p>
+    </div>
+</div>
+
+
+
+<!-- FOOTER -->
+<style>
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 20px 25px;
+    margin-top: 0px;
+    height : 500px
+}
+
+.footer h1 {
+    color: orange;
+    font-size: 50px;
+    margin-bottom: 100px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: gray;
+    text-decoration: none;
+    font-size: 35px;
+    margin: 0 33px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.social-icons {
+    margin: 40px 0;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 35px;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: orange;
+    transform: scale(1.2);
+}
+
+.footer p {
+    color: gray;
+    font-size: 25px;
+    margin-top: 70px;
+}
+</style>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<footer class="footer">
+
+    <h1>Hotmusic.com</h1>
+
+    <div class="footer-links">
+        <a href="Feedback">Feedback</a>
+        <a href="#">Contact Us</a>
+        <a href="#">@Instagram</a>
+    </div>
+
+    <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <p>&copy; 2026 Hotmusic || All rights reserved.</p>
+
+</footer>
+
+
+{%endblock%}

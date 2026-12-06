@@ -1,0 +1,206 @@
+{% extends "base.html" %}
+<title>Blood kid yvok</title>
+{% block content %}
+
+<br><br>
+<u><h1 style="font-size:50px;padding: 12px;color:blue">Blood kid</h1></u>
+
+<image src="{{ url_for('static',filename='images/Bloodkid.jpg')}}" style="box-shadow: 0 0 25px rgba(600, 0, 0, 0.4);height:640px;width:800px;margin:90px">
+<br>
+<h1>Blood Kid Yvok is a Zambian rapper, singer, and songwriter known for his emotional storytelling, melodic rap style, and relatable lyrics that often focus on life struggles, relationships, street experiences, and personal growth. Rising from Zambia's growing hip-hop scene, he gained popularity through hit songs and collaborations that connected strongly with young listeners across the country. </h1><br><br><br><br><br><br><br><br>
+
+
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-dark rounded-1 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+<br><br><h1 style="color:white;padding:0px 380px">SONGS</h1>
+<br>
+</ul>
+<br>
+
+
+<!-- STYLE 1 -->
+
+<!-- Yandeke speed -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Yandeke speed">
+        <image src="{{ url_for('static',filename='images/Yandeke speed.webp')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Blood kid<br>
+        (Yandeke speed)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Yandeke speed.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!-- Nalichinja -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Nalichinja">
+        <image src="{{ url_for('static',filename='images/Nalichinja.jpg')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Blood kid<br>
+        (Nalichinja)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Nalichinja.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!-- Back 2 back freestyle -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Back 2 back freestyle">
+        <image src="{{ url_for('static',filename='images/Back 2 back freestyle.jpeg')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Blood kid<br>
+        (Back 2 back freestyle)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Back 2 back freestyle.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!-- Samflosing -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Samflosing">
+        <image src="{{ url_for('static',filename='images/Samflosing.jpeg')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Blood kid<br>
+        (Samflosing)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Samflosing.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+<!-- Big munani -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Big munani">
+        <image src="{{ url_for('static',filename='images/Big munani.png')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Blood kid<br>
+        (Big munani)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Big munani.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+
+<!-- FOOTER -->
+<style>
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 20px 25px;
+    margin-top: 80px;
+    height : 500px
+}
+
+.footer h1 {
+    color: orange;
+    font-size: 50px;
+    margin-bottom: 100px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: gray;
+    text-decoration: none;
+    font-size: 35px;
+    margin: 0 33px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.social-icons {
+    margin: 40px 0;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 35px;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: orange;
+    transform: scale(1.2);
+}
+
+.footer p {
+    color: gray;
+    font-size: 25px;
+    margin-top: 70px;
+}
+</style>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<footer class="footer">
+
+    <h1>Hotmusic.com</h1>
+
+    <div class="footer-links">
+        <a href="Feedback">Feedback</a>
+        <a href="#">Contact Us</a>
+        <a href="#">@Instagram</a>
+    </div>
+
+    <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <p>&copy; 2026 Hotmusic || All rights reserved.</p>
+
+</footer>
+
+
+{%endblock%}

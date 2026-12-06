@@ -1,0 +1,210 @@
+{% extends "base.html" %}
+<title>Towela kaira</title>
+{% block content %}
+
+<br><br>
+<u><h1 style="font-size:50px;padding: 12px;color:blue">Towela</h1></u>
+
+<image src="{{ url_for('static',filename='images/Towela.jpeg')}}" style="box-shadow: 0 0 25px rgba(600, 0, 0, 0.4);height:640px;width:800px;margin:90px">
+<br>
+<h1>Towela Kaira is a Zambian singer, songwriter, performer, and actress born on 9 December 1993 in Lusaka, Zambia. Known professionally as Towela, she has become one of Zambia’s leading female artists through her unique blend of Afro-fusion, R&B, and pop music. </h1><br><br><br><br><br><br><br><br>
+
+
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-dark rounded-1 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+<br><br><h1 style="color:white;padding:0px 380px">SONGS</h1>
+<br>
+</ul>
+<br>
+
+<!-- STYLE 1 -->
+
+<!-- Do me -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Do me">
+        <img src="{{ url_for('static',filename='images/Do me.jpeg')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Towela<br>
+        (Do me)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Do me.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- Nakuyewa -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Nakuyewa">
+        <img src="{{ url_for('static',filename='images/Nakuyewa.jpeg')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Towela<br>
+        (Nakuyewa)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Nakuyewa.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- Sticky -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Sticky">
+        <img src="{{ url_for('static',filename='images/Sticky.jpeg')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Towela<br>
+        (Sticky)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Sticky.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- My man my man -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="My man my man">
+        <img src="{{ url_for('static',filename='images/My man my man.jpeg')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Towela<br>
+        (My man my man)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/My man my man.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- Mulengeni -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Mulengeni">
+        <img src="{{ url_for('static',filename='images/Mulengeni.jpeg')}}"
+             style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Towela<br>
+        (Mulengeni)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Mulengeni.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+
+
+
+<!-- FOOTER -->
+<style>
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 20px 25px;
+    margin-top: 80px;
+    height : 500px
+}
+
+.footer h1 {
+    color: orange;
+    font-size: 50px;
+    margin-bottom: 100px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: gray;
+    text-decoration: none;
+    font-size: 35px;
+    margin: 0 33px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.social-icons {
+    margin: 40px 0;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 35px;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: orange;
+    transform: scale(1.2);
+}
+
+.footer p {
+    color: gray;
+    font-size: 25px;
+    margin-top: 70px;
+}
+</style>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<footer class="footer">
+
+    <h1>Hotmusic.com</h1>
+
+    <div class="footer-links">
+        <a href="Feedback">Feedback</a>
+        <a href="#">Contact Us</a>
+        <a href="#">@Instagram</a>
+    </div>
+
+    <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <p>&copy; 2026 Hotmusic || All rights reserved.</p>
+
+</footer>
+
+{%endblock%}

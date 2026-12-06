@@ -1,0 +1,376 @@
+{% extends "base.html" %}
+<title>Drake</title>
+{% block content %}
+
+<br><br>
+<u><h1 style="font-size:50px;padding: 12px;color:blue">Drake</h1></u>
+
+<image src="{{ url_for('static',filename='images/Drake.jpeg')}}" style="box-shadow: 0 0 25px rgba(0, 0, 500, 0.4);height:640px;width:800px;margin:90px">
+<br>
+<h1>Drake (born Aubrey Drake Graham on October 24, 1986, in Toronto, Canada)</h1><br>
+
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-dark rounded-1 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+<br><br><h1 style="color:white;padding:0px 330px">  SONGS</h1>
+<br>
+</ul>
+
+
+<!-- STYLE 1 -->
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Nokia">
+        <img src="{{ url_for('static',filename='images/Nokia.jpeg')}}"
+             style="box-shadow:0 0 15px rgba(490,0,0,0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Drake<br>
+        (Nokia)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Nokia.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Which one">
+        <img src="{{ url_for('static',filename='images/Which one.jpeg')}}"
+             style="box-shadow:0 0 15px rgba(490,0,0,0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Drake<br>
+        (Which one)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Which one.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="What did i miss">
+        <img src="{{ url_for('static',filename='images/What did i miss.jpeg')}}"
+             style="box-shadow:0 0 15px rgba(490,0,0,0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Drake<br>
+        (What did i miss)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/What did i miss.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Plot twist">
+        <img src="{{ url_for('static',filename='images/Iceman.jpeg')}}"
+             style="box-shadow:0 0 15px rgba(490,0,0,0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Drake<br>
+        (Plot twist)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Plot twist.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Fortworth">
+        <img src="{{ url_for('static',filename='images/Fortworth.jpeg')}}"
+             style="box-shadow:0 0 15px rgba(490,0,0,0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Drake<br>
+        (Fortworth)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Fortworth.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+<!-- IMAGE AND LABEL -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+
+    <a href="Laugh now cry later">
+        <img src="{{ url_for('static',filename='images/Laugh now cry later.png')}}"
+             style="box-shadow:0 0 15px rgba(490,0,0,0.4);
+                    height:310px;
+                    width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Drake<br>
+        (Laugh now cry later)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Laugh now cry later.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+
+</div>
+
+
+
+
+<br>
+<br>
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-dark rounded-1 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+<br><br>
+</ul>
+
+<!-- Horizontal Scrollable Image Gallery with Text -->
+<div style="
+    display: flex;
+    overflow-x: auto;
+    gap: 30px;
+    padding: 10px;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background:skyblue;
+    height:350px;
+    width:973px;
+">
+
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Janice stfu"><img src="static/images/Iceman.jpeg" alt="Image 1" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 23px;
+            font-weight: bold;
+            color: #333;
+        ">Janice STFU</p>
+    </div>
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="National treasure"><img src="static/images/Iceman.jpeg" alt="Image 2" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 23px;
+            font-weight: bold;
+            color: #333;
+        ">National treasure</p>
+    </div>
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Shabang"><img src="static/images/Iceman.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a> 
+        <p style="
+            margin-top: 6px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #333;
+        ">Shabang</p>
+    </div>
+    
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Trade fair"><img src="static/images/Trade fair.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">Fair trade </p>
+    </div>
+        
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="TSU"><img src="static/images/Trade fair.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">TSU</p>
+    </div>
+
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Girls want girls"><img src="static/images/Trade fair.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">Girls want girls</p>
+    </div>
+    
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Going bad"><img src="static/images/Going bad.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">Going bad ft Drake</p>
+    </div>
+</div>
+
+
+
+<!-- FOOTER -->
+<style>
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 20px 25px;
+    margin-top: 0px;
+    height : 500px
+}
+
+.footer h1 {
+    color: orange;
+    font-size: 50px;
+    margin-bottom: 100px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: gray;
+    text-decoration: none;
+    font-size: 35px;
+    margin: 0 33px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.social-icons {
+    margin: 40px 0;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 35px;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: orange;
+    transform: scale(1.2);
+}
+
+.footer p {
+    color: gray;
+    font-size: 25px;
+    margin-top: 70px;
+}
+</style>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<footer class="footer">
+
+    <h1>Hotmusic.com</h1>
+
+    <div class="footer-links">
+        <a href="Feedback">Feedback</a>
+        <a href="#">Contact Us</a>
+        <a href="#">@Instagram</a>
+    </div>
+
+    <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <p>&copy; 2026 Hotmusic || All rights reserved.</p>
+
+</footer>
+
+{%endblock%}

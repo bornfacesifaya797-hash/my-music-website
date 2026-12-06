@@ -1,0 +1,355 @@
+{% extends "base.html" %}
+<title>Lil tjay</title>
+{% block content %}
+
+<br><br>
+<u><h1 style="font-size:50px;padding: 12px;color:blue">Lil tjay</h1></u>
+
+<image src="{{ url_for('static',filename='images/Lil tjay.jpg')}}" style="box-shadow: 0 0 25px rgba(0, 0, 500, 0.4);height:640px;width:800px;margin:90px">
+<br>
+<h1>Lil Tjay, whose real name is Tione Jayden Merritt, is an American rapper and singer born on April 30, 2001, in the Bronx, New York City, USA. He rose to fame in 2018 with his hit song Resume and gained worldwide recognition through songs such as Brothers, F.N., Calling My Phone featuring 6LACK, and Pop Out with Polo G. Lil Tjay is known for his melodic rap style, emotional lyrics, and ability to combine hip-hop with elements of R&B.</h1><br>
+
+
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-dark rounded-1 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+<br><br><h1 style="color:white;padding:0px 380px">SONGS</h1>
+<br>
+</ul>
+<br>
+
+
+<!-- STYLE 1 -->
+
+<!-- Free the bros -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+    <a href="Free the bros">
+        <image src="{{ url_for('static',filename='images/Free the bros.jpeg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);height:310px;width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Lil tjay<br>
+        (Free the bros)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Lol.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+</div>
+
+
+<!-- Fn -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+    <a href="Fn">
+        <image src="{{ url_for('static',filename='images/Fn.jpeg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);height:310px;width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Lil tjay<br>
+        (Fn)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Lol.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+</div>
+
+
+<!-- Run it up -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+    <a href="Run it up">
+        <image src="{{ url_for('static',filename='images/Destined to win.jpeg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);height:310px;width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Lil tjay<br>
+        (Run it up)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Lol.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+</div>
+
+
+<!-- Calling my phone -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+    <a href="Calling my phone">
+        <image src="{{ url_for('static',filename='images/Calling my phone.jpg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);height:310px;width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Lil tjay<br>
+        (Calling my phone)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Lol.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+</div>
+
+
+<!-- Champagne papi -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+    <a href="Champagne papi">
+        <image src="{{ url_for('static',filename='images/Champagne papi.jpeg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);height:310px;width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Lil tjay<br>
+        (Champagne papi)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Lol.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+</div>
+
+
+<!-- 2 grown -->
+<div style="display:flex;align-items:center;margin:35px;gap:200px;">
+    <a href="2 grown">
+        <image src="{{ url_for('static',filename='images/2 grown.jpeg')}}"
+               style="box-shadow: 0 0 15px rgba(490, 0, 0, 0.4);height:310px;width:330px;">
+    </a>
+
+    <h1 style="font-size:50px;margin:0;">
+        Lil tjay<br>
+        (2 grown)<br>
+        <audio controls controlsList="nodownload">
+            <source src="static/audio/Lol.mp3" type="audio/mpeg">
+        </audio>
+    </h1>
+</div>
+
+
+
+
+<br>
+<br>
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-dark rounded-1 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+<br><br>
+</ul>
+
+<!-- Horizontal Scrollable Image Gallery with Text -->
+<div style="
+    display: flex;
+    overflow-x: auto;
+    gap: 30px;
+    padding: 10px;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background:skyblue;
+    height:350px;
+    width:973px;
+">
+
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Brothers"><img src="static/images/Brothers.webp" alt="Image 1" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 23px;
+            font-weight: bold;
+            color: #333;
+        ">Brothers</p>
+    </div>
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Sex sounds"><img src="static/images/Destined to win.jpeg" alt="Image 2" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 23px;
+            font-weight: bold;
+            color: #333;
+        ">Sex sounds</p>
+    </div>
+
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Way out the hood"><img src="static/images/Way out the hood.webp" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a> 
+        <p style="
+            margin-top: 6px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #333;
+        ">Way out the hood</p>
+    </div>
+    
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Run it up"><img src="static/images/Destined to win.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">Run it up</p>
+    </div>
+        
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Leaked"><img src="static/images/Leaked.jpg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">Leaked</p>
+    </div>
+
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Pop out"><img src="static/images/Pop out.png" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">Pop out ft tjay</p>
+    </div>
+    
+
+    <!-- Item -->
+    <div style="flex-shrink: 0; text-align: center;">
+        <a href="Mood swings"><img src="static/images/Mood swings.jpeg" alt="Image 3" style="
+            width: 280px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        "></a>
+        <p style="
+            margin-top: 6px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #333;
+        ">Mood swings ft tjay</p>
+    </div>
+</div>
+
+
+
+<!-- FOOTER -->
+<style>
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 20px 25px;
+    margin-top: 0px;
+    height : 500px
+}
+
+.footer h1 {
+    color: orange;
+    font-size: 50px;
+    margin-bottom: 100px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: gray;
+    text-decoration: none;
+    font-size: 35px;
+    margin: 0 33px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.social-icons {
+    margin: 40px 0;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 35px;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: orange;
+    transform: scale(1.2);
+}
+
+.footer p {
+    color: gray;
+    font-size: 25px;
+    margin-top: 70px;
+}
+</style>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<footer class="footer">
+
+    <h1>Hotmusic.com</h1>
+
+    <div class="footer-links">
+        <a href="Feedback">Feedback</a>
+        <a href="#">Contact Us</a>
+        <a href="#">@Instagram</a>
+    </div>
+
+    <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <p>&copy; 2026 Hotmusic || All rights reserved.</p>
+
+</footer>
+
+{%endblock%}

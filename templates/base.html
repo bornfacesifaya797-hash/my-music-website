@@ -1,0 +1,302 @@
+<html>
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+   
+   
+   
+    <title>{% block title %}{% endblock %}</title>
+</head>
+<body>
+
+
+
+<!-- Nav bar  1 -->
+<nav class="navbar navbar-dark bg-dark fixed-top" style="height:78px;font-size: 34px;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><h3>Hot music 🔥</h3></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">🎵</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a></li>
+            
+<li class="nav-item">              
+  <!-- DARK MODE BUTTON -->
+<button style="width:350px;font-size:28px " id="darkModeBtn" onclick="toggleDarkMode()">
+    🌙 Dark Mode
+</button>
+
+<style>
+#darkModeBtn {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #222;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#darkModeBtn:hover {
+    transform: scale(1.05);
+}
+
+body.dark-mode {
+    background: #111;
+    color: white;
+}
+
+body.dark-mode h1,
+body.dark-mode p,
+body.dark-mode li {
+    color: white;
+}
+
+body.dark-mode #darkModeBtn {
+    background: white;
+    color: #111;
+}
+</style>
+
+<script>
+function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+
+    const button = document.getElementById("darkModeBtn");
+
+    if (document.body.classList.contains("dark-mode")) {
+        button.innerHTML = "☀️ Light Mode";
+    } else {
+        button.innerHTML = "🌙 Dark Mode";
+    }
+}
+</script>
+            
+            
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Rate</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              follow on
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="#">facebook</a></li>
+              <li><a class="dropdown-item" href="#">tiktok</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Instagram</a></li>
+            </ul>
+          </li>
+        </ul>
+        
+      </div>
+    </div>
+  </div>
+    
+  
+</nav><br><br><br>
+
+
+<!-- Nav bar 2 -->
+<br>
+<ul class="nav nav-pills nav-fill gap-2 p-1 small bg-primary rounded-5 shadow-sm" id="pillNav2" role="tablist" style="--bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color: var(--bs-primary); --bs-nav-pills-link-active-bg: var(--bs-white);">
+
+  <li class="nav-item" role="presentation">
+    <a href="/"> <button class="nav-link active rounded-5" id="home-tab2" data-bs-toggle="tab" type="button" role="tab" aria-selected="true"style="height:80px;font-size: 27px;">Home</button></a>
+  </li>
+  <li class="nav-item" role="presentation">
+   <a href="Feedback"> <button   class="nav-link rounded-5" id="profile-tab2" data-bs-toggle="tab" type="button" role="tab" aria-selected="false" style="height:80px;font-size: 27px;">Feedback</button></a>
+   
+  </li>
+  <li class="nav-item" role="presentation">
+    <a href="Upload"><button class="nav-link rounded-5" id="contact-tab2" data-bs-toggle="tab" type="button" role="tab" aria-selected="false" style="height:80px;font-size: 27px;">Upload</button></a>
+  </li>
+</ul>
+
+<!-- Hotmusic image -->   
+<image src="{{ url_for('static',filename='images/hotmusic.png')}}" style="height:590px;width:850px;margin:55px;">     
+ 
+     
+
+
+<!-- Search bar -->
+<nav class="navbar bg-body-tertiary">
+  <div class="container-fluid">
+
+    <form class="d-flex" role="search" method="post" style="position:relative;">
+
+      <div style="position:relative; width:500px;">
+
+        <input
+          class="form-control me-2"
+          type="search"
+          id="searchInput"
+          name="nm"
+          autocomplete="off"
+          style="height:75px;
+                 width:500px;
+                 font-size:26px;
+                 border-radius:30px;
+                 box-shadow:0 0 15px rgba(490,0,0,0.4);
+                 border:2px solid #007bff;
+                 padding-left:25px;"
+          placeholder="Search for songs"
+          aria-label="Search"
+        />
+
+        <!-- Suggestions -->
+        <div id="suggestions"></div>
+
+      </div>
+
+      <button
+        type="submit"
+        class="btn btn-success"
+        style="width:130px;
+               height:70px;
+               border-radius:15px;
+               font-size:30px;">
+        search
+      </button>
+
+    </form>
+  </div>
+</nav>
+
+
+<style>
+#suggestions {
+    position: absolute;
+    top: 82px;
+    left: 0;
+    width: 500px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+    overflow: hidden;
+    z-index: 9999;
+    display: none;
+}
+
+.suggestion-item {
+    padding: 15px 20px;
+    font-size: 22px;
+    color: #222;
+    cursor: pointer;
+    border-bottom: 1px solid #ddd;
+}
+
+.suggestion-item:hover {
+    background: #007bff;
+    color: white;
+}
+</style>
+
+
+<script>
+
+const searchInput = document.getElementById("searchInput");
+const suggestionsBox = document.getElementById("suggestions");
+
+
+/* Your songs/pages */
+const songs = [
+
+   "2 grown", "3 headed goat", "6 for 6", "21", "100k", "223s", "772 love", "Adam sandler", "Ahhh ha", "All girls are the same", "All in", "All my life", "Already dead", "Alright", "Am begging","Back 2 back freestyle", "Bae bae", "Band4band", "Bandit", "Bang bang", "Barely holding on", "base", "Be something", "Beautiful pain", "Behind the scene", "Big business", "Big munani", "Black and white", "Black hearted", "Blood on my jeans","Bloodkid", "Boring soul", "Brothers", "Bruce wayne", "Budget", "Butter pecan", "Butterfly effect", "Calling my phone", "Casi casi", "Central cee", "Chafina", "Champagne papi", "Charleh", "Chile one", "Chosen 1","Cigarettes", "City girls", "Close friends", "Cold shoulder", "Come & go", "Come and go", "Commitment issues", "Condom", "Confessions", "Conversations", "CRG", "Dancehall ting", "Dangerously in love", "Dark side", "Deep wounds", "Desire", "Die with you", "Different species", "Distraction", "Dizo west", "Do me", "Doja", "Drake", "Drip too hard", "Driving nails", "Empty out your pockets", "Empty", "Epidemic", "Extra","Fast", "Fair trade","Used to","Valuable pain","Virtual","Vybz Kartel","Wagwan","Wah war","Wandered to LA","Watch over me","Way out the hood","We don't get along","Wgft","Whap whap",
+"What did i miss","What happened to virgil","Which one","Wishing well","With you","Woah","Y fi dat","Yandeke speed","Ynw melly","Yo maps","Yosemite","Your love","Some days", "Sorrys & ferraris", "Space cadet", "Spartan soldier", "Spending addiction", "Sprinter", "Stand by me", "Stay for the night", "Stay high", "Sticky", "Straight back to it", "Suicidal", "Sum 2 prove", "Take care", "The bigger picture", "Thorns", "Through da storm", "Titanic", "Touch me", "Towela", "Truth in the lies", "Try again", "TSU", "Twalimenda", "Uko iyo", "Unique", "Unruly freestyle", "Untouchable", "Up up and away","On one tonight", "Outside today", "Panic", "Partin ways", "Peace muchipalakasa", "Plot twist", "Polo g", "Pop out again", "Pop out", "Question mark", "Rain fallin", "Rapstar", "Rich and blind", "Righteous", "Robbery", "Round and round", "Run it up", "Same me", "Samflosing", "Sanity", "Sex sounds", "Shabang", "Shadow boxing", "Sicko mode", "Slang that iron", "Slime cry", "Smile", "So deep", "Soft girl era", "Sold out dates","Mind of melvin","Miracle","Misfit","Mixed personalities","Moses","Motw","Mulengeni","Murder on my mind","My darling","My man my man","Nakuyewa","Nalichinja","National treasure","Nba Wagwan","NBA","Negative energy","Nevada","No heart","No introduction","No love","No return","No sleep","No smoke","No time wasted","No time","Nokia","Obsessed with you","On one tonight","Outside today","Heartless", "Heatless", "Hello", "Home ain't home", "home", "House arrest tingz", "Hype life", "I forgive them", "I know", "I want it", "If you like", "In my head", "It's over", "Janice stfu", "Juice wrld", "Kacey talk", "Late night thoughts", "Laugh now cry later", "Leaked", "Lean wit me", "Let go", "Life's a mess", "Lil tjay", "Lil top", "Loading", "Lonely child", "Love or lifestyle", "Lucid dreams", "Mama cry", "Martin & Gina","Fighting demons", "Finer things", "Finest", "Flaws and sins", "Flex", "Flowers", "FN", "Forever be mine", "Fortworth", "Freddy Krueger", "Free the bros", "Gang gang", "GBP", "Geenie", "Genie", "Girls want girls", "Glo limit", "Go stupid", "God and time", "God featuring woman", "Gods eye", "Going bad", "Got damn", "Gunna", "Hard body", "Hate the other side", "Hear me calling", "Heart and soul", "Heart of a giant", "Heartbreak nemidanso","Pop it","House arrest tingz",
+
+
+] ;
+
+
+searchInput.addEventListener("input", function() {
+
+    const text = this.value.toLowerCase().trim();
+
+    suggestionsBox.innerHTML = "";
+
+    if (text === "") {
+        suggestionsBox.style.display = "none";
+        return;
+    }
+
+
+    /* Find matching songs */
+    const results = songs.filter(song =>
+        song.toLowerCase().includes(text)
+    );
+
+
+    if (results.length === 0) {
+        suggestionsBox.style.display = "none";
+        return;
+    }
+
+
+    /* Show suggestions */
+    results.forEach(song => {
+
+        const item = document.createElement("div");
+
+        item.className = "suggestion-item";
+
+        item.textContent = song;
+
+
+        item.onclick = function() {
+
+            searchInput.value = song;
+
+            suggestionsBox.style.display = "none";
+
+        };
+
+
+        suggestionsBox.appendChild(item);
+
+    });
+
+
+    suggestionsBox.style.display = "block";
+
+});
+
+
+/* Hide suggestions when clicking outside */
+document.addEventListener("click", function(event) {
+
+    if (!searchInput.contains(event.target) &&
+        !suggestionsBox.contains(event.target)) {
+
+        suggestionsBox.style.display = "none";
+
+    }
+
+});
+
+</script>
+
+
+
+
+
+      
+                                                                   
+{% block content %}
+{% endblock %}
+    
+    
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
